@@ -4,6 +4,8 @@ Sort support messages into your own categories without training a model.
 
 **Live demo:** https://hafiz-aqib-akhtar.netlify.app/ai/smart-inbox/
 
+![Cover](cover.png)
+
 ![Screenshot](screenshot.png)
 
 **Model:** Xenova/all-MiniLM-L6-v2 (message and category similarity)
